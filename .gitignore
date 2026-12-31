@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+node_modules/
+.next/
+data/
+*.db
+# secrets: never publish
+.env.*
+!.env.example
+client_secret*.json
+*credentials*.json
+*.key
+*.pem
+*.p12
